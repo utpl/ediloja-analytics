@@ -1,0 +1,18 @@
+# Python / Django
+apps/api/venv/
+apps/api/__pycache__/
+apps/api/**/__pycache__/
+apps/api/*.pyc
+apps/api/staticfiles/
+apps/api/.env
+
+# Node / Next.js
+node_modules/
+apps/web/.next/
+apps/web/.env.local
+.turbo/
+
+# General
+.DS_Store
+*.log
+.env
